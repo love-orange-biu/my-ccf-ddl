@@ -13,7 +13,10 @@ CONFERENCES = [
     "ICME", "ICMR", "IJCAI", "ICWSM", "ICASSP", "IUI",
 ]
 
-# 只保留最近 N 天到未来的日程（想保留所有历史记录可改为 None）
+# 2. 提前提醒天数（例如 [7, 3, 1] 表示提前 7 天、3 天、1 天提醒；留空 [] 则不提醒）
+REMINDER_DAYS = [7, 3, 1]
+
+# 3. 只保留最近 N 天到未来的日程（想保留所有历史记录可改为 None）
 KEEP_PAST_DAYS = 180
 
 SOURCE_URLS = [
@@ -60,8 +63,23 @@ def make_utc_vtimezone(tzid: str):
         f"END:VTIMEZONE"
     )
 
+def inject_alarms(event_str: str, summary: str) -> str:
+    if not REMINDER_DAYS or "BEGIN:VALARM" in event_str:
+        return event_str
+    alarms = []
+    clean_summary = summary.strip().replace("\r", "").replace("\n", " ")
+    for days in REMINDER_DAYS:
+        alarms.append(
+            "BEGIN:VALARM\r\n"
+            f"TRIGGER:-P{days}D\r\n"
+            "ACTION:DISPLAY\r\n"
+            f"DESCRIPTION:{clean_summary}（还有 {days} 天）\r\n"
+            "END:VALARM"
+        )
+    alarm_block = "\r\n".join(alarms)
+    return re.sub(r"END:VEVENT\s*$", alarm_block + "\r\nEND:VEVENT", event_str)
+
 def filter_ics(raw_ics: str) -> str:
-    # 保留原文件中的所有 VTIMEZONE 定义
     vtz_blocks = re.findall(r"BEGIN:VTIMEZONE.*?END:VTIMEZONE", raw_ics, re.DOTALL)
     defined_tzids = set()
     for blk in vtz_blocks:
@@ -94,30 +112,26 @@ def filter_ics(raw_ics: str) -> str:
         event_str = block[: end_idx + len("END:VEVENT")].strip()
         unfolded = re.sub(r"\r?\n[ \t]", "", event_str)
 
-        # 优先按 X-CCFDDL-CONFERENCE 精准匹配，避免 AAMAS/ECAI 等误匹配
         m_conf = re.search(r"^X-CCFDDL-CONFERENCE:(.*)$", unfolded, re.MULTILINE)
-        target = m_conf.group(1) if m_conf else ""
-        if not target:
-            m_sum = re.search(r"^SUMMARY(?:;[^:]*)?:(.*)$", unfolded, re.MULTILINE)
-            target = m_sum.group(1) if m_sum else ""
+        m_sum = re.search(r"^SUMMARY(?:;[^:]*)?:(.*)$", unfolded, re.MULTILINE)
+        summary = m_sum.group(1) if m_sum else "会议截稿提醒"
+        target = m_conf.group(1) if m_conf else summary
 
         if not match_conference(target):
             continue
 
-        # 过滤过早的历史日程
         if cutoff_str:
             m_dt = re.search(r"^DTSTART(?:;[^:]*)?:(\d{8})", unfolded, re.MULTILINE)
             if m_dt and m_dt.group(1) < cutoff_str:
                 continue
 
-        # 记录保留日程用到的所有时区
         for m_tz in re.finditer(r'TZID=(?:"([^"]+)"|([^:;]+))', unfolded):
             tz = m_tz.group(1) or m_tz.group(2)
             used_tzids.add(tz.strip())
 
+        event_str = inject_alarms(event_str, summary)
         kept_events.append(event_str)
 
-    # 自动补全缺失的 UTC±HH:MM 时区定义，保证 Mac 日历时间换算准确
     for tz in sorted(used_tzids - defined_tzids):
         blk = make_utc_vtimezone(tz)
         if blk:
