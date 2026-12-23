@@ -1,7 +1,8 @@
 BEGIN:VCALENDAR
-X-WR-CALNAME:My CCF Deadlines
 VERSION:2.0
 PRODID:-//会议截止日历//ccfddl.com//
+CALSCALE:GREGORIAN
+X-WR-CALNAME:My CCF Deadlines
 BEGIN:VTIMEZONE
 TZID:UTC-12:00
 BEGIN:STANDARD
@@ -9,6 +10,132 @@ DTSTART:19700101T000000
 TZNAME:UTC-12:00
 TZOFFSETFROM:-1200
 TZOFFSETTO:-1200
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:UTC-07:00
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:UTC-07:00
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0700
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:UTC-08:00
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:UTC-08:00
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0800
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:UTC+00:00
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:UTC+00:00
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:UTC-05:00
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:UTC-05:00
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0500
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:UTC+01:00
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:UTC+01:00
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0100
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:UTC+08:00
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:UTC+08:00
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:UTC-06:00
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:UTC-06:00
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0600
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:UTC+07:00
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:UTC+07:00
+TZOFFSETFROM:+0700
+TZOFFSETTO:+0700
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:UTC-10:00
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:UTC-10:00
+TZOFFSETFROM:-1000
+TZOFFSETTO:-1000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:UTC+02:00
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:UTC+02:00
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0200
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:UTC-04:00
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:UTC-04:00
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0400
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:UTC-11:00
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:UTC-11:00
+TZOFFSETFROM:-1100
+TZOFFSETTO:-1100
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:UTC+03:00
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:UTC+03:00
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:UTC+10:00
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:UTC+10:00
+TZOFFSETFROM:+1000
+TZOFFSETTO:+1000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
@@ -394,89 +521,6 @@ LOCATION:Montréal\, Québec\, Canada
 URL:https://aaai.org/conference/aaai/aaai-27/
 X-CCFDDL-CONFERENCE:AAAI 2027
 X-CCFDDL-ID:aaai27
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AAMAS 2024 Deadline [AAAI track]
-DTSTART;TZID="UTC-12:00":20240108T235959
-DTEND;TZID="UTC-12:00":20240109T000059
-DTSTAMP:20261223T121810Z
-UID:713dc5e7-1845-5fbe-97ca-b424044db00b
-DESCRIPTION:International Conference on Autonomous Agents and Multiagent S
- ystems\n🗓️ 会议时间: May 8-10\, 2024\n📍 会议地点: Auckland
- \, New Zealand\n⏰ 原始截止时间 (UTC-12): 2024-01-08 23:59:59\n分
- 类: 人工智能 (AI)\nCCF B\, CORE A*\, THCPL B\n会议官网: https://w
- ww.aamas2024-conference.auckland.ac.nz/\nDBLP索引: https://dblp.org/db/c
- onf/ifaamas
-LOCATION:Auckland\, New Zealand
-URL:https://www.aamas2024-conference.auckland.ac.nz/
-X-CCFDDL-CONFERENCE:AAMAS 2024
-X-CCFDDL-ID:aamas24
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AAMAS 2025 Deadline [AAAI track]
-DTSTART;TZID="UTC-12:00":20250108T235959
-DTEND;TZID="UTC-12:00":20250109T000059
-DTSTAMP:20261223T121810Z
-UID:17f91de6-9d11-5609-a5ed-46ecba0eda2c
-DESCRIPTION:International Conference on Autonomous Agents and Multiagent S
- ystems\n🗓️ 会议时间: May 21-23\, 2025\n📍 会议地点: Detroit
- \, Michigan\, USA\n⏰ 原始截止时间 (UTC-12): 2025-01-08 23:59:59\n
- 分类: 人工智能 (AI)\nCCF B\, CORE A*\, THCPL B\n会议官网: https:
- //aamas2025.org/\nDBLP索引: https://dblp.org/db/conf/ifaamas
-LOCATION:Detroit\, Michigan\, USA
-URL:https://aamas2025.org/
-X-CCFDDL-CONFERENCE:AAMAS 2025
-X-CCFDDL-ID:aamas25
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AAMAS 2026 Deadline [AAAI track]
-DTSTART;TZID="UTC-12:00":20251117T235959
-DTEND;TZID="UTC-12:00":20251118T000059
-DTSTAMP:20261223T121810Z
-UID:6cfc0b37-812c-5898-ae36-7099777de0ef
-DESCRIPTION:International Conference on Autonomous Agents and Multiagent S
- ystems\n🗓️ 会议时间: May 27-29\, 2026\n📍 会议地点: Paphos
- \, Cyprus\n⏰ 原始截止时间 (UTC-12): 2025-11-17 23:59:59\n分类: 
- 人工智能 (AI)\nCCF B\, CORE A*\, THCPL B\n会议官网: https://cyprus
- conferences.org/aamas2026\nDBLP索引: https://dblp.org/db/conf/ifaamas
-LOCATION:Paphos\, Cyprus
-URL:https://cyprusconferences.org/aamas2026
-X-CCFDDL-CONFERENCE:AAMAS 2026
-X-CCFDDL-ID:aamas26
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AAMAS 2027 Deadline [AAAI fast track\; eligible AAAI-27 Main Techn
- ical Track resubmissions only]
-DTSTART;TZID="UTC-12:00":20261211T235959
-DTEND;TZID="UTC-12:00":20261212T000059
-DTSTAMP:20261223T121810Z
-UID:af315191-1999-5f68-9e94-e6c62a2d9297
-DESCRIPTION:International Conference on Autonomous Agents and Multiagent S
- ystems\n🗓️ 会议时间: May 3-7\, 2027\n📍 会议地点: Hanoi\, V
- ietnam\n⏰ 原始截止时间 (AoE): 2026-12-11 23:59:59\n分类: 人工
- 智能 (AI)\nCCF B\, CORE A*\, THCPL B\n会议官网: https://warwick.ac.u
- k/fac/sci/dcs/aamas2027/\nDBLP索引: https://dblp.org/db/conf/ifaamas
-LOCATION:Hanoi\, Vietnam
-URL:https://warwick.ac.uk/fac/sci/dcs/aamas2027/
-X-CCFDDL-CONFERENCE:AAMAS 2027
-X-CCFDDL-ID:aamas27
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AAMAS 2027 Final Decisions [AAAI fast track\; eligible AAAI-27 Mai
- n Technical Track resubmissions only]
-DTSTART;TZID="UTC-12:00":20270201T235959
-DTEND;TZID="UTC-12:00":20270202T000059
-DTSTAMP:20261223T121810Z
-UID:faa329e0-7db2-5074-95d8-a3774e633d1b
-DESCRIPTION:International Conference on Autonomous Agents and Multiagent S
- ystems\n🗓️ 会议时间: May 3-7\, 2027\n📍 会议地点: Hanoi\, V
- ietnam\n⏰ 原始截止时间 (AoE): 2027-02-01 23:59:59\n分类: 人工
- 智能 (AI)\nCCF B\, CORE A*\, THCPL B\n会议官网: https://warwick.ac.u
- k/fac/sci/dcs/aamas2027/\nDBLP索引: https://dblp.org/db/conf/ifaamas
-LOCATION:Hanoi\, Vietnam
-URL:https://warwick.ac.uk/fac/sci/dcs/aamas2027/
-X-CCFDDL-CONFERENCE:AAMAS 2027
-X-CCFDDL-ID:aamas27
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ACL 2021 Abstract Deadline
@@ -1268,38 +1312,6 @@ X-CCFDDL-CONFERENCE:CVPR 2027
 X-CCFDDL-ID:cvpr27
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ECAI 2022 Abstract Deadline [Joint IJCAI-ECAI]
-DTSTART;TZID="UTC+01:00":20220108T125900
-DTEND;TZID="UTC+01:00":20220108T130000
-DTSTAMP:20261223T121810Z
-UID:0b40314d-2123-5aa5-b86e-33183d402119
-DESCRIPTION:European Conference on Artificial Intelligence\n🗓️ 会议
- 时间: July 25-29\, 2022\n📍 会议地点: Vienna\, Austria\n⏰ 原始
- 截止时间 (UTC+1): 2022-01-08 12:59:00\n分类: 人工智能 (AI)\nCCF 
- B\, CORE A\n会议官网: https://ijcai-22.org/\nDBLP索引: https://dblp.
- org/db/conf/ecai
-LOCATION:Vienna\, Austria
-URL:https://ijcai-22.org/
-X-CCFDDL-CONFERENCE:ECAI 2022
-X-CCFDDL-ID:ecai22
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ECAI 2022 Deadline [Joint IJCAI-ECAI]
-DTSTART;TZID="UTC+01:00":20220114T235959
-DTEND;TZID="UTC+01:00":20220115T000059
-DTSTAMP:20261223T121810Z
-UID:bc5a19c5-fe17-5bdb-999d-a8f6d1640860
-DESCRIPTION:European Conference on Artificial Intelligence\n🗓️ 会议
- 时间: July 25-29\, 2022\n📍 会议地点: Vienna\, Austria\n⏰ 原始
- 截止时间 (UTC+1): 2022-01-14 23:59:59\n分类: 人工智能 (AI)\nCCF 
- B\, CORE A\n会议官网: https://ijcai-22.org/\nDBLP索引: https://dblp.
- org/db/conf/ecai
-LOCATION:Vienna\, Austria
-URL:https://ijcai-22.org/
-X-CCFDDL-CONFERENCE:ECAI 2022
-X-CCFDDL-ID:ecai22
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ECCV 2022 Deadline
 DTSTART;TZID="UTC-08:00":20220307T115900
 DTEND;TZID="UTC-08:00":20220307T120000
@@ -1410,54 +1422,6 @@ LOCATION:Virtual
 URL:https://iccv2021.thecvf.com/
 X-CCFDDL-CONFERENCE:ICCV 2021
 X-CCFDDL-ID:iccv21
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICCV 2023 Deadline
-DTSTART:20230308T235959Z
-DTEND:20230309T000059Z
-DTSTAMP:20261223T121810Z
-UID:ada4739d-a0e5-5c93-9e55-32b04c68f0ea
-DESCRIPTION:IEEE International Conference on Computer Vision\n🗓️ 会
- 议时间: October 4-6\, 2023\n📍 会议地点: Paris\n⏰ 原始截止
- 时间 (UTC+0): 2023-03-08 23:59:59\n分类: 人工智能 (AI)\nCCF A\, CO
- RE A*\, THCPL A\n会议官网: https://iccv2023.thecvf.com/\nDBLP索引: h
- ttps://dblp.org/db/conf/iccv
-LOCATION:Paris
-URL:https://iccv2023.thecvf.com/
-X-CCFDDL-CONFERENCE:ICCV 2023
-X-CCFDDL-ID:iccv23
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICCV 2025 Abstract Deadline
-DTSTART:20250304T095959Z
-DTEND:20250304T100059Z
-DTSTAMP:20261223T121810Z
-UID:b9ef8572-4bb7-5898-8731-c74f6bc7e268
-DESCRIPTION:IEEE International Conference on Computer Vision\n🗓️ 会
- 议时间: October 21-23\, 2025\n📍 会议地点: Honolulu\, Hawaii (Hyb
- rid)\n⏰ 原始截止时间 (UTC+0): 2025-03-04 09:59:59\n分类: 人工
- 智能 (AI)\nCCF A\, CORE A*\, THCPL A\n会议官网: https://iccv.thecvf.
- com/Conferences/2025\nDBLP索引: https://dblp.org/db/conf/iccv
-LOCATION:Honolulu\, Hawaii (Hybrid)
-URL:https://iccv.thecvf.com/Conferences/2025
-X-CCFDDL-CONFERENCE:ICCV 2025
-X-CCFDDL-ID:iccv25
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICCV 2025 Deadline
-DTSTART:20250308T095959Z
-DTEND:20250308T100059Z
-DTSTAMP:20261223T121810Z
-UID:ee3eae82-643a-5872-b15d-ff96c8d864c5
-DESCRIPTION:IEEE International Conference on Computer Vision\n🗓️ 会
- 议时间: October 21-23\, 2025\n📍 会议地点: Honolulu\, Hawaii (Hyb
- rid)\n⏰ 原始截止时间 (UTC+0): 2025-03-08 09:59:59\n分类: 人工
- 智能 (AI)\nCCF A\, CORE A*\, THCPL A\n会议官网: https://iccv.thecvf.
- com/Conferences/2025\nDBLP索引: https://dblp.org/db/conf/iccv
-LOCATION:Honolulu\, Hawaii (Hybrid)
-URL:https://iccv.thecvf.com/Conferences/2025
-X-CCFDDL-CONFERENCE:ICCV 2025
-X-CCFDDL-ID:iccv25
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ICCV 2027 Abstract Deadline
@@ -1656,40 +1620,6 @@ LOCATION:Vancouver Convention Center\, Vancouver\, Canada
 URL:https://icml.cc/Conferences/2025
 X-CCFDDL-CONFERENCE:ICML 2025
 X-CCFDDL-ID:icml25
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICML 2026 Abstract Deadline [Paper Submissions Open on OpenReview 
- Jan 08 2026 12:00AM UTC-0]
-DTSTART:20260124T115959Z
-DTEND:20260124T120059Z
-DTSTAMP:20261223T121810Z
-UID:16abbf26-c8eb-5d62-a966-90ff5184cb28
-DESCRIPTION:International Conference on Machine Learning\n🗓️ 会议
- 时间: July 6-11\, 2026\n📍 会议地点: Seoul\, Korea\n⏰ 原始截
- 止时间 (UTC+0): 2026-01-24 11:59:59\n分类: 人工智能 (AI)\nCCF A\,
-  CORE A*\, THCPL A\n会议官网: https://icml.cc/Conferences/2026\nDBLP
- 索引: https://dblp.org/db/conf/icml
-LOCATION:Seoul\, Korea
-URL:https://icml.cc/Conferences/2026
-X-CCFDDL-CONFERENCE:ICML 2026
-X-CCFDDL-ID:icml26
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICML 2026 Deadline [Paper Submissions Open on OpenReview Jan 08 20
- 26 12:00AM UTC-0]
-DTSTART:20260129T115959Z
-DTEND:20260129T120059Z
-DTSTAMP:20261223T121810Z
-UID:eea27fee-105a-50b5-8f73-0405ac4be17e
-DESCRIPTION:International Conference on Machine Learning\n🗓️ 会议
- 时间: July 6-11\, 2026\n📍 会议地点: Seoul\, Korea\n⏰ 原始截
- 止时间 (UTC+0): 2026-01-29 11:59:59\n分类: 人工智能 (AI)\nCCF A\,
-  CORE A*\, THCPL A\n会议官网: https://icml.cc/Conferences/2026\nDBLP
- 索引: https://dblp.org/db/conf/icml
-LOCATION:Seoul\, Korea
-URL:https://icml.cc/Conferences/2026
-X-CCFDDL-CONFERENCE:ICML 2026
-X-CCFDDL-ID:icml26
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ICML 2027 Abstract Deadline
@@ -2317,136 +2247,6 @@ X-CCFDDL-CONFERENCE:IROS 2027
 X-CCFDDL-ID:iros27
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:NeurIPS 2021 Abstract Deadline
-DTSTART:20210521T200000Z
-DTEND:20210521T200100Z
-DTSTAMP:20261223T121811Z
-UID:50c59816-62a7-5256-8a25-df6105fdc955
-DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ 
- 会议时间: December 7-10\, 2021\n📍 会议地点: Virtual\n⏰ 原始
- 截止时间 (UTC+0): 2021-05-21 20:00:00\n分类: 人工智能 (AI)\nCCF 
- A\, CORE A*\, THCPL A\n会议官网: https://neurips.cc/Conferences/2021/
- \nDBLP索引: https://dblp.org/db/conf/nips
-LOCATION:Virtual
-URL:https://neurips.cc/Conferences/2021/
-X-CCFDDL-CONFERENCE:NeurIPS 2021
-X-CCFDDL-ID:nips21
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NeurIPS 2021 Deadline
-DTSTART:20210528T200000Z
-DTEND:20210528T200100Z
-DTSTAMP:20261223T121811Z
-UID:8e9536c8-e2a1-5e7a-9d38-60c94e33907e
-DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ 
- 会议时间: December 7-10\, 2021\n📍 会议地点: Virtual\n⏰ 原始
- 截止时间 (UTC+0): 2021-05-28 20:00:00\n分类: 人工智能 (AI)\nCCF 
- A\, CORE A*\, THCPL A\n会议官网: https://neurips.cc/Conferences/2021/
- \nDBLP索引: https://dblp.org/db/conf/nips
-LOCATION:Virtual
-URL:https://neurips.cc/Conferences/2021/
-X-CCFDDL-CONFERENCE:NeurIPS 2021
-X-CCFDDL-ID:nips21
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NeurIPS 2022 Abstract Deadline
-DTSTART:20220516T200000Z
-DTEND:20220516T200100Z
-DTSTAMP:20261223T121811Z
-UID:99b4cd32-4fcf-53ae-80fc-de86be6d97ba
-DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ 
- 会议时间: November 28-December 1 (In-person) and December 6-8 (Virtual
- )\, 2022\n📍 会议地点: New Orleans\, Louisiana\, USA (Hybrid)\n⏰ 
- 原始截止时间 (UTC+0): 2022-05-16 20:00:00\n分类: 人工智能 (AI)
- \nCCF A\, CORE A*\, THCPL A\n会议官网: https://neurips.cc/Conferences/
- 2022\nDBLP索引: https://dblp.org/db/conf/nips
-LOCATION:New Orleans\, Louisiana\, USA (Hybrid)
-URL:https://neurips.cc/Conferences/2022
-X-CCFDDL-CONFERENCE:NeurIPS 2022
-X-CCFDDL-ID:nips22
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NeurIPS 2022 Deadline
-DTSTART:20220519T200000Z
-DTEND:20220519T200100Z
-DTSTAMP:20261223T121811Z
-UID:ee37f228-d57b-579c-a01d-d1acf8c98e19
-DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ 
- 会议时间: November 28-December 1 (In-person) and December 6-8 (Virtual
- )\, 2022\n📍 会议地点: New Orleans\, Louisiana\, USA (Hybrid)\n⏰ 
- 原始截止时间 (UTC+0): 2022-05-19 20:00:00\n分类: 人工智能 (AI)
- \nCCF A\, CORE A*\, THCPL A\n会议官网: https://neurips.cc/Conferences/
- 2022\nDBLP索引: https://dblp.org/db/conf/nips
-LOCATION:New Orleans\, Louisiana\, USA (Hybrid)
-URL:https://neurips.cc/Conferences/2022
-X-CCFDDL-CONFERENCE:NeurIPS 2022
-X-CCFDDL-ID:nips22
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NeurIPS 2023 Abstract Deadline
-DTSTART:20230511T200000Z
-DTEND:20230511T200100Z
-DTSTAMP:20261223T121811Z
-UID:96845bb5-4ba8-5f1e-ab3c-5b5253abcf32
-DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ 
- 会议时间: December 12-14\, 2023\n📍 会议地点: New Orleans\, Loui
- siana\, USA\n⏰ 原始截止时间 (UTC+0): 2023-05-11 20:00:00\n分类: 
- 人工智能 (AI)\nCCF A\, CORE A*\, THCPL A\n会议官网: https://neurip
- s.cc/Conferences/2023\nDBLP索引: https://dblp.org/db/conf/nips
-LOCATION:New Orleans\, Louisiana\, USA
-URL:https://neurips.cc/Conferences/2023
-X-CCFDDL-CONFERENCE:NeurIPS 2023
-X-CCFDDL-ID:nips23
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NeurIPS 2023 Deadline
-DTSTART:20230517T200000Z
-DTEND:20230517T200100Z
-DTSTAMP:20261223T121811Z
-UID:38d849d2-3c40-55aa-8093-01f63e7e53d0
-DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ 
- 会议时间: December 12-14\, 2023\n📍 会议地点: New Orleans\, Loui
- siana\, USA\n⏰ 原始截止时间 (UTC+0): 2023-05-17 20:00:00\n分类: 
- 人工智能 (AI)\nCCF A\, CORE A*\, THCPL A\n会议官网: https://neurip
- s.cc/Conferences/2023\nDBLP索引: https://dblp.org/db/conf/nips
-LOCATION:New Orleans\, Louisiana\, USA
-URL:https://neurips.cc/Conferences/2023
-X-CCFDDL-CONFERENCE:NeurIPS 2023
-X-CCFDDL-ID:nips23
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NeurIPS 2024 Abstract Deadline
-DTSTART:20240515T200000Z
-DTEND:20240515T200100Z
-DTSTAMP:20261223T121811Z
-UID:6075abbe-a532-56cc-84cf-1a315aba7553
-DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ 
- 会议时间: December 11-13\, 2024\n📍 会议地点: Vancouver\, Canada
- \n⏰ 原始截止时间 (UTC+0): 2024-05-15 20:00:00\n分类: 人工智
- 能 (AI)\nCCF A\, CORE A*\, THCPL A\n会议官网: https://neurips.cc/Conf
- erences/2024\nDBLP索引: https://dblp.org/db/conf/nips
-LOCATION:Vancouver\, Canada
-URL:https://neurips.cc/Conferences/2024
-X-CCFDDL-CONFERENCE:NeurIPS 2024
-X-CCFDDL-ID:nips24
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NeurIPS 2024 Deadline
-DTSTART:20240522T200000Z
-DTEND:20240522T200100Z
-DTSTAMP:20261223T121811Z
-UID:2cafe3c3-d21d-542e-b88d-44f9eddcad4f
-DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ 
- 会议时间: December 11-13\, 2024\n📍 会议地点: Vancouver\, Canada
- \n⏰ 原始截止时间 (UTC+0): 2024-05-22 20:00:00\n分类: 人工智
- 能 (AI)\nCCF A\, CORE A*\, THCPL A\n会议官网: https://neurips.cc/Conf
- erences/2024\nDBLP索引: https://dblp.org/db/conf/nips
-LOCATION:Vancouver\, Canada
-URL:https://neurips.cc/Conferences/2024
-X-CCFDDL-CONFERENCE:NeurIPS 2024
-X-CCFDDL-ID:nips24
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:NeurIPS 2025 Abstract Deadline
 DTSTART;TZID="UTC-12:00":20250511T235959
 DTEND;TZID="UTC-12:00":20250512T000059
@@ -2479,40 +2279,6 @@ LOCATION:San Diego Convention Center\, USA\; Mexico City\, Mexico
 URL:https://neurips.cc/Conferences/2025
 X-CCFDDL-CONFERENCE:NeurIPS 2025
 X-CCFDDL-ID:nips25
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NeurIPS 2026 Abstract Deadline
-DTSTART:20260505T115959Z
-DTEND:20260505T120059Z
-DTSTAMP:20261223T121811Z
-UID:94188948-6db1-5636-99cc-ec542c507eba
-DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ 
- 会议时间: December 8-10 (Sydney)\, December 9-11 (Atlanta and Paris)\,
-  2026\n📍 会议地点: Sydney\, Australia\; Atlanta\, USA\; Paris\, Fra
- nce\n⏰ 原始截止时间 (UTC+0): 2026-05-05 11:59:59\n分类: 人工
- 智能 (AI)\nCCF A\, CORE A*\, THCPL A\n会议官网: https://neurips.cc/C
- onferences/2026\nDBLP索引: https://dblp.org/db/conf/nips
-LOCATION:Sydney\, Australia\; Atlanta\, USA\; Paris\, France
-URL:https://neurips.cc/Conferences/2026
-X-CCFDDL-CONFERENCE:NeurIPS 2026
-X-CCFDDL-ID:nips26
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NeurIPS 2026 Deadline
-DTSTART:20260507T115959Z
-DTEND:20260507T120059Z
-DTSTAMP:20261223T121811Z
-UID:5dae0e1f-e6a0-526e-bd5f-38cd70bc2724
-DESCRIPTION:Conference on Neural Information Processing Systems\n🗓️ 
- 会议时间: December 8-10 (Sydney)\, December 9-11 (Atlanta and Paris)\,
-  2026\n📍 会议地点: Sydney\, Australia\; Atlanta\, USA\; Paris\, Fra
- nce\n⏰ 原始截止时间 (UTC+0): 2026-05-07 11:59:59\n分类: 人工
- 智能 (AI)\nCCF A\, CORE A*\, THCPL A\n会议官网: https://neurips.cc/C
- onferences/2026\nDBLP索引: https://dblp.org/db/conf/nips
-LOCATION:Sydney\, Australia\; Atlanta\, USA\; Paris\, France
-URL:https://neurips.cc/Conferences/2026
-X-CCFDDL-CONFERENCE:NeurIPS 2026
-X-CCFDDL-ID:nips26
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:NeurIPS 2026 Rebuttal Submission
@@ -2731,23 +2497,6 @@ X-CCFDDL-CONFERENCE:ICASSP 2021
 X-CCFDDL-ID:icassp21
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ICASSP 2022 Deadline
-DTSTART:20211006T235959Z
-DTEND:20211007T000059Z
-DTSTAMP:20261223T121811Z
-UID:9cdf93e5-6c02-59ed-bdd8-18f5d49fdc37
-DESCRIPTION:IEEE International Conference on Acoustics\, Speech\, and Sign
- al Processing\n🗓️ 会议时间: May 7-13 (Virtual) and May 24-27 (In-
- person)\, 2022\n📍 会议地点: Singapore and Online\n⏰ 原始截止
- 时间 (UTC+0): 2021-10-06 23:59:59\n分类: 计算机图形学与多媒
- 体 (CG)\nCCF B\, CORE B\, THCPL B\n会议官网: https://2022.ieeeicassp.
- org\nDBLP索引: https://dblp.org/db/conf/icassp
-LOCATION:Singapore and Online
-URL:https://2022.ieeeicassp.org
-X-CCFDDL-CONFERENCE:ICASSP 2022
-X-CCFDDL-ID:icassp22
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ICASSP 2023 Deadline
 DTSTART;TZID="UTC-12:00":20221026T235959
 DTEND;TZID="UTC-12:00":20221027T000059
@@ -2896,38 +2645,6 @@ LOCATION:Brisbane\, Australia
 URL:https://www.2023.ieeeicme.org/
 X-CCFDDL-CONFERENCE:ICME 2023
 X-CCFDDL-ID:icme23
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICME 2024 Deadline
-DTSTART:20231230T235959Z
-DTEND:20231231T000059Z
-DTSTAMP:20261223T121811Z
-UID:24701d6c-4982-578f-ba03-c1e6792c9c3f
-DESCRIPTION:The IEEE International Conference on Multimedia & Expo\n🗓
- ️ 会议时间: July 16-18\, 2024\n📍 会议地点: Niagara Falls\, ON
- \, Canada\n⏰ 原始截止时间 (UTC+0): 2023-12-30 23:59:59\n分类: 
- 计算机图形学与多媒体 (CG)\nCCF B\, CORE A\n会议官网: https:/
- /2024.ieeeicme.org/\nDBLP索引: https://dblp.org/db/conf/icme
-LOCATION:Niagara Falls\, ON\, Canada
-URL:https://2024.ieeeicme.org/
-X-CCFDDL-CONFERENCE:ICME 2024
-X-CCFDDL-ID:icme24
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ICME 2025 Deadline
-DTSTART:20241223T235959Z
-DTEND:20241224T000059Z
-DTSTAMP:20261223T121811Z
-UID:d15d323e-3986-59a7-8336-c34baa4b91f7
-DESCRIPTION:The IEEE International Conference on Multimedia & Expo\n🗓
- ️ 会议时间: June 30 - July 4\, 2025\n📍 会议地点: Nantes\, Fra
- nce\n⏰ 原始截止时间 (UTC+0): 2024-12-23 23:59:59\n分类: 计算
- 机图形学与多媒体 (CG)\nCCF B\, CORE A\n会议官网: https://2025.
- ieeeicme.org/\nDBLP索引: https://dblp.org/db/conf/icme
-LOCATION:Nantes\, France
-URL:https://2025.ieeeicme.org/
-X-CCFDDL-CONFERENCE:ICME 2025
-X-CCFDDL-ID:icme25
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ICME 2026 Deadline
